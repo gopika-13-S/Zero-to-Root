@@ -36,6 +36,10 @@ Reconnaissance → Service and traffic analysis → Vulnerability scanning
 - How to communicate technical findings to decision-makers
 - How to connect vulnerability evidence to practical remediation
 
+## Report preview
+
+![Security threat identification report preview](docs/security-threat-identification-preview.png)
+
 ## Reports
 
 - [Security Threat Identification Report](Security_Threat_Identification_Report.pdf)
